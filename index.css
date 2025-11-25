@@ -1,0 +1,466 @@
+
+body {
+    font-family: "Georgia", serif;
+    background: #0d0d0d;
+    margin: 0;
+    padding: 0;
+    color: #e6d6a9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.segmento {
+    width: 100%;
+    padding: 40px 20px;
+    max-width: 1200px;
+}
+
+/* --- TITULOS DE SESIÓN UNIFICADOS --- */
+.titulo-sesion-global {
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-top: 18px;
+    color: #c8a96b;
+}
+
+.divider {
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(to right, #b89257, #7a6236);
+    margin: 40px 0;
+}
+
+
+/*SESIONES 10*/
+.titulo-principal {
+    text-align: center;
+    font-size: 3.6em;
+    color: #c8a96b;
+    margin-bottom: 10px;
+}
+
+.titulo-segmento {
+    text-align: center;
+    color: #e6d6a9;
+    margin-bottom: 20px;
+}
+
+/* Estructura fila */
+.fila-s10 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    box-sizing: border-box;
+}
+
+.fila-orden .menu-izq { order: 1; }
+.fila-orden .centro-s10 { order: 2; }
+.fila-orden .tarjeta-descuento { order: 3; }
+
+/* Menú */
+.menu {
+    width: 240px;
+    border: 1px solid #b89257;
+    border-radius: 8px;
+    background: #111;
+    overflow: hidden;
+}
+
+.menu button {
+    width: 100%;
+    padding: 12px;
+    background: #1a1a1a;
+    color: #e6d6a9;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.submenu {
+    max-height: 0;
+    overflow: hidden;
+    background-color: #2e2e2e;
+    transition: max-height 0.5s;
+}
+
+.menu:hover .submenu { max-height: 150px; }
+
+.submenu a {
+    display: block;
+    padding: 10px;
+    color: #e6d6a9;
+    text-decoration: none;
+}
+
+/* Botón central */
+.centro-s10 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.boton-dorado {
+    background: linear-gradient(135deg, #c8a96b, #b89257);
+    border: none;
+    padding: 14px 30px;
+    color: #1a1a1a;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(255,215,0,0.15);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.boton-dorado:hover,
+.boton-dorado:focus {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 18px 40px rgba(255,215,0,0.28);
+    filter: brightness(1.08);
+    outline: none;
+}
+
+/* Tarjeta */
+.tarjeta-descuento {
+    width: 260px;
+    background: #1a1a1a;
+    border: 2px solid #c8a96b;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.18);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.tarjeta-descuento:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 22px 48px rgba(255, 215, 0, 0.35);
+}
+
+.tarjeta-descuento h3 { color: #c8a96b; margin: 0 0 8px 0; }
+.tarjeta-descuento p { color: #e6d6a9; margin: 0; }
+
+
+
+/*SESIONES 11*/
+.subtitulo {
+    text-align: center;
+    color: #c8a96b;
+    font-size: 2.1em;
+    margin-bottom: 20px;
+}
+
+.contenedor {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    width: 300px;
+    background: #1b1b1b;
+    border: 2px solid #b89257;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(255, 215, 0, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.38);
+}
+
+.img-contenedor {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.img-contenedor img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.boton {
+    background: linear-gradient(135deg, #c8a96b, #b89257);
+    border: none;
+    padding: 12px 20px;
+    color: #1a1a1a;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.boton:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+/*SESIONES 12*/
+.banner {
+    width: 100%;
+    background: #b89257;
+    color: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    animation: moverBanner 3s forwards;
+}
+
+@keyframes moverBanner {
+    from { transform: translateX(-100%); opacity: 0; }
+    to   { transform: translateX(0); opacity: 1; }
+}
+
+.banner.animado {
+    animation: animarbanner 3s 1.5s infinite alternate;
+}
+
+@keyframes animarbanner {
+    0% { background-color: #b89257; transform: scale(1); }
+    100% { background-color: #1a1a1a; transform: scale(1.06); }
+}
+
+.landing-h1 {
+    opacity: 0;
+    animation: aparecerTexto 1s forwards;
+    text-align: center;
+}
+
+@keyframes aparecerTexto {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Fundadores */
+.contenedor-empleados {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.tarjeta-empleado {
+    width: 260px;
+    background: #1a1a1a;
+    border: 2px solid #b89257;
+    padding: 18px;
+    border-radius: 12px;
+    opacity: 0;
+    animation: fadeUp 1.6s forwards;
+    text-align: center;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Caja animada */
+.caja-moverse {
+    width: 90px;
+    height: 90px;
+    background: #b89257;
+    margin: 20px auto;
+    animation: moverCaja 2s infinite alternate ease-in-out;
+}
+
+@keyframes moverCaja {
+    from { transform: translateX(0); border-radius: 0; }
+    to   { transform: translateX(200px); border-radius: 50%; }
+}
+
+
+/*SESION 13*/
+.animaciones-joyeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.joya-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #c8a96b;
+    font-weight: bold;
+    gap: 12px;
+}
+
+.joya-box div {
+    width: 110px;
+    height: 110px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.20);
+}
+
+/* 1) Diamante */
+.diamante-gira {
+    background: linear-gradient(135deg, #c8a96b, #f8e7b2);
+    clip-path: polygon(50% 0%, 90% 35%, 70% 100%, 30% 100%, 10% 35%);
+    animation: rotarDiamante 2.5s linear infinite;
+}
+
+@keyframes rotarDiamante {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* 2) Oro líquido */
+.oro-cambia {
+    background: linear-gradient(135deg, #b89257, #c8a96b);
+    animation: flujoOro 3s infinite alternate;
+}
+
+@keyframes flujoOro {
+    0% { filter: brightness(1); transform: scale(1); }
+    100% { filter: brightness(1.4); transform: scale(1.12); }
+}
+
+/* 3) Gema circuito */
+.gema-mueve {
+    background: radial-gradient(circle, #ffe7a0, #c89a3c);
+    border-radius: 50%;
+    position: relative;
+    animation: circuitoGema 4s infinite linear;
+}
+
+@keyframes circuitoGema {
+    0%   { transform: translate(0, 0); }
+    25%  { transform: translate(80px, 0); }
+    50%  { transform: translate(80px, 80px); }
+    75%  { transform: translate(0, 80px); }
+    100% { transform: translate(0, 0); }
+}
+
+/* 4) Resplandor */
+.resplandor {
+    background: #b89257;
+    animation: brilloAlterno 2s infinite alternate ease-in-out;
+}
+
+@keyframes brilloAlterno {
+    0% { box-shadow: 0 0 8px rgba(255, 215, 0, 0.4); transform: scale(1); }
+    100% { box-shadow: 0 0 30px rgba(255, 215, 0, 0.85); transform: scale(1.15); }
+}
+
+
+/*SESION 14*/
+#sesion14 { text-align: center; }
+
+.descripcion-s14 {
+    margin-bottom: 25px;
+    color: #e6d6a9;
+}
+
+.animaciones-s14 {
+    margin-top: 20px;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.box-anim {
+    width: 120px;
+    height: 120px;
+    background: #1a1a1a;
+    border: 2px solid #c8a96b;
+    color: #e6d6a9;
+    font-size: 0.9em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(255,215,0,0.18);
+}
+
+.joya-giro { animation: giroJoya 1s linear 3; }
+
+@keyframes giroJoya {
+    from { transform: rotate(0deg); filter: brightness(1); }
+    to   { transform: rotate(360deg); filter: brightness(1.4); }
+}
+
+.joya-delay {
+    opacity: 0;
+    animation: aparecerJoya 1.7s forwards;
+    animation-delay: 2s;
+}
+
+@keyframes aparecerJoya {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.joya-color { animation: alternarDorado 2.2s infinite alternate; }
+
+@keyframes alternarDorado {
+    from { background: #1a1a1a; border-color: #c8a96b; }
+    to   { background: #c8a96b; border-color: #ffffff; color:#1a1a1a; }
+}
+
+.joya-mov {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg,#b89257,#c8a96b);
+    border-radius: 14px;
+    animation: joyaMovimiento 4s infinite ease-in-out;
+}
+
+@keyframes joyaMovimiento {
+    0%   { transform: translate(0,0) scale(1); }
+    25%  { transform: translate(120px,0) scale(1.1); }
+    50%  { transform: translate(120px,120px) scale(0.9); }
+    75%  { transform: translate(0,120px) scale(1.1); }
+    100% { transform: translate(0,0) scale(1); }
+}
+
+
+/*sesiones centreadas*/
+.descripcion-s10,
+.descripcion-s11,
+.descripcion-s12,
+.descripcion-s13,
+.descripcion-s14 {
+    text-align: center;
+    width: 100%;
+    font-size: 18px;
+    margin-top: 12px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #c8a96b;
+}
+
+
+/*Responsive*/
+@media (max-width: 900px) {
+    .fila-s10 { flex-direction: column; gap: 18px; padding: 0 16px; }
+    .centro-s10 { order: 2; }
+    .menu-izq { order: 1; }
+    .tarjeta-descuento { order: 3; }
+    .menu, .tarjeta-descuento { width: 100%; max-width: 520px; }
+}
+
+@media (max-width: 480px) {
+    .img-contenedor { height: 200px; }
+    .titulo-principal { font-size: 2.2em; }
+}
